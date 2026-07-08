@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="龚玟泽的个人网站：一个可交互的 AirJam 手势乐器实验台和 Build Log。"
+    />
+    <title>龚玟泽 / Build Log</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-shell nav">
+      <a class="brand" href="#top" aria-label="回到首页">
+        <span class="brand-mark">G</span>
+        <span>龚玟泽 / AI Systems Builder</span>
+      </a>
+      <nav class="nav-links" aria-label="页面导航">
+        <a href="#studio">AirJam</a>
+        <a href="#build-log">Build Log</a>
+        <a href="#about">About</a>
+        <a href="mailto:gongwz77@163.com">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="site-shell hero" id="studio">
+        <div>
+          <p class="eyebrow">Build &gt; Talk / Personal Work</p>
+          <h1>把 AI 做成能被触摸的系统。</h1>
+          <p class="hero-copy">
+            我是龚玟泽，同济大学人工智能专业学生。我喜欢把模型、数据、后端、前端和硬件控制接起来：
+            让手势变成声音，让图像检测生成痕迹，让文本情绪被小模型理解，让机械臂真正动起来。
+          </p>
+          <div class="hero-actions">
+            <a class="button button--primary" href="#build-log">看建造日志</a>
+            <a class="button" href="mailto:gongwz77@163.com">gongwz77@163.com</a>
+          </div>
+        </div>
+
+        <div class="stage" data-stage>
+          <div class="stage-top">
+            <div>
+              <span class="signal-label">Gesture signal</span>
+              <strong class="signal-name" data-signal>Open Palm</strong>
+            </div>
+            <div class="instrument-chip" data-instrument>Synth Pad</div>
+          </div>
+
+          <div class="hand-visual" aria-hidden="true">
+            <div class="stage-gradient"></div>
+            <div class="palm"></div>
+            <div class="wave" data-wave></div>
+          </div>
+
+          <p class="readout" data-readout>
+            Open Palm stretches into Synth Pad: the browser receives a WebSocket-style signal from the vision backend.
+          </p>
+
+          <div class="gesture-pad" aria-label="AirJam 手势演奏台">
+            <button type="button" data-gesture="pinch">Pinch</button>
+            <button type="button" data-gesture="fist">Fist</button>
+            <button type="button" data-gesture="open" aria-pressed="true">Open</button>
+            <button type="button" data-gesture="point">Point</button>
+            <button type="button" data-gesture="two">Two</button>
+            <button type="button" data-gesture="swipe">Swipe</button>
+            <button type="button" data-gesture="grab">Grab</button>
+            <button type="button" data-gesture="route">Route</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="site-shell section" aria-labelledby="focus-title">
+        <div class="section-header">
+          <h2 id="focus-title">当前信号</h2>
+        </div>
+        <div class="focus-panel">
+          <div class="focus-panel__meta">
+            <p class="eyebrow" data-focus-meta>2026 / AI Builder / Team Lead / 93 / 94 tests passed</p>
+            <h3 data-focus-title>AirJam Gesture Instrument</h3>
+          </div>
+          <div>
+            <p data-focus-summary>
+              一个由摄像头驱动的手势乐器，把手部意图通过 YOLO11、HandLandmarks、UDP 和 WebSocket 路由变成可演奏的声音。
+            </p>
+            <div class="focus-stack" data-focus-stack>
+              <span>Python</span><span>MaixPy</span><span>YOLO11</span><span>WebSocket</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="site-shell section" id="build-log">
+        <div class="section-header">
+          <h2>Build Log</h2>
+          <p>
+            通过Build Log，我正把我形成中的能力拆开展示：算法复现、模型微调、系统优化、AI 应用原型、
+            视觉硬件控制，以及一次次从 0 到 1 的交付。
+          </p>
+        </div>
+        <div class="build-grid" data-timeline></div>
+      </section>
+
+      <section class="site-shell section" id="about">
+        <div class="section-header">
+          <h2>我在想什么</h2>
+          <p>
+            我对 AI 的兴趣不止是更高的指标，也包括它怎样进入真实世界：怎样响应人、怎样解释结果、怎样和硬件、
+            网络、前端界面一起工作。
+          </p>
+        </div>
+        <div class="about-band">
+          <article class="about-cell">
+            <h3>模型之外</h3>
+            <p>
+              从 BERT 情感分类到 AIGC detection，我在训练、复现和评估中学习模型能力的边界；
+              从 AirJam 到机械臂，我更关心模型输出怎样被工程系统可靠地使用。
+            </p>
+          </article>
+          <article class="about-cell">
+            <h3>系统之内</h3>
+            <p>
+              我写过 FastAPI + React/Vite 的 AI 笔记助手，也做过 C++ Socket 并行计算。
+              对我来说，好的项目不是“用了 AI”，而是把数据流、接口、体验和测试都接稳。
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-shell footer">
+      <span>龚玟泽 / 同济大学人工智能</span>
+      <span>
+        <a href="mailto:gongwz77@163.com">gongwz77@163.com</a>
+      </span>
+    </footer>
+
+    <script src="./app.browser.js"></script>
+  </body>
+</html>
